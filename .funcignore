@@ -1,0 +1,15 @@
+.git*
+.github/
+.venv/
+.pytest_cache/
+__pycache__/
+infra/
+/reports/
+tests/
+local.settings.json
+local.settings.json.example
+pyproject.toml
+requirements-dev.txt
+README.md
+*.pyc
+.DS_Store

@@ -1,0 +1,13 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    "AZURE_SUBSCRIPTION_ID": "00000000-0000-0000-0000-000000000000",
+    "REPORT_STORAGE_ACCOUNT_URL": "https://<storage-account>.blob.core.windows.net",
+    "REPORT_CONTAINER_NAME": "audit-reports",
+    "ACS_ENDPOINT": "https://<acs-resource>.communication.azure.com",
+    "ACS_SENDER_ADDRESS": "DoNotReply@<guid>.azurecomm.net",
+    "RECIPIENT_EMAIL": "you@example.com"
+  }
+}

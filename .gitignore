@@ -1,0 +1,31 @@
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Local scan reports (root-level output folder only, not auditor/reports/)
+/reports/
+
+# Azure Functions local settings (may contain local config/secrets)
+local.settings.json
+.python_packages/
+
+# Environment files
+.env
+.env.*
+
+# Terraform state & local provider binaries
+infra/.terraform/
+infra/.terraform.lock.hcl
+infra/*.tfstate
+infra/*.tfstate.*
+infra/terraform.tfvars
+infra/*.tfplan
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
